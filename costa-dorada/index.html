@@ -44,7 +44,7 @@ section.b{padding:clamp(56px,8vw,96px) 0}
 .btn-l{border-color:rgba(255,255,255,.7);color:#fff}.btn-l:hover{background:rgba(255,255,255,.12)}
 .wa-i{width:20px;height:20px;fill:currentColor;flex:none}
 
-.vid{position:relative;margin-left:auto;margin-right:auto;border-radius:16px;overflow:hidden;background:#0b1a33;aspect-ratio:16/9}
+.vid{position:relative;width:100%;margin-left:auto;margin-right:auto;border-radius:16px;overflow:hidden;background:#0b1a33;aspect-ratio:16/9}
 .vid video{width:100%;height:100%;object-fit:cover}
 .vid .cap{position:absolute;left:14px;top:14px;background:rgba(15,37,71,.82);color:#fff;font-size:13px;font-weight:600;padding:5px 12px;border-radius:20px}
 .vid .cap i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff4d4d;margin-right:6px;animation:rec 1.4s infinite}
@@ -52,6 +52,12 @@ section.b{padding:clamp(56px,8vw,96px) 0}
 a:focus-visible,button:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
 .ref{font-size:12px;color:var(--ink2);margin-top:12px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* ajustes celular */
+.hero .lugar{display:inline-block;background:rgba(8,20,30,.45);backdrop-filter:blur(4px);padding:5px 12px;border-radius:20px;text-shadow:none;line-height:1.5}
+.wa-float{transition:opacity .3s,transform .3s}
+.wa-float.oculto{opacity:0;transform:scale(.6);pointer-events:none}
+@media(max-width:760px){.hero .lugar{font-size:11.5px;letter-spacing:.1em}}
 </style>
 </head>
 <body>
@@ -80,9 +86,11 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--oro);outline-offset
 .hero{position:relative;min-height:min(100svh,880px);display:flex;align-items:flex-end;color:#fff;background:var(--navy) url(media/hero.jpg) center/cover;overflow:hidden}
 .hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 45% 40% at 88% 14%,rgba(15,37,71,.55),rgba(15,37,71,0) 70%),linear-gradient(180deg,rgba(15,37,71,.55) 0%,rgba(15,37,71,.05) 35%,rgba(15,37,71,.35) 60%,rgba(15,37,71,.92) 100%)}
+@media(max-width:760px){.hero:after{background:linear-gradient(180deg,rgba(15,37,71,.55) 0%,rgba(15,37,71,.1) 22%,rgba(15,37,71,.5) 40%,rgba(15,37,71,.93) 62%,rgba(15,37,71,.98) 100%)}.hero .btns .btn{flex:1 1 100%}}
 .hero .max{position:relative;z-index:1;width:100%;padding-top:120px;padding-bottom:clamp(40px,7vw,80px)}
 .hero .logo{position:absolute;z-index:2;top:clamp(86px,11vh,118px);right:max(24px,calc((100vw - 1180px)/2 + 24px));width:clamp(170px,19vw,270px);height:auto;filter:drop-shadow(0 4px 18px rgba(0,0,0,.4))}
 @media(max-width:600px){.hero .logo{top:80px;width:150px}}
+.hero .max>*{text-shadow:0 2px 14px rgba(0,0,0,.45)}
 .hero .lugar{font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--oro)}
 .hero h1{font-family:Montserrat,Poppins,sans-serif;font-size:clamp(34px,5.2vw,60px);font-weight:800;line-height:1.05;margin:10px 0 16px;max-width:760px;text-wrap:balance}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
@@ -170,7 +178,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--oro);outline-offset
       </ul>
       <div class="mini">
         <figure><video class="auto" muted loop playsinline preload="none" poster="img/pistas.jpg"><source src="../media/playa-mar.mp4" type="video/mp4"></video><figcaption>Playa Los Palos</figcaption></figure>
-        <figure><video class="auto" muted loop playsinline preload="none"><source src="../media/plaza-palos.mp4" type="video/mp4"></video><figcaption>Plaza de La Yarada Los Palos</figcaption></figure>
+        <figure><video class="auto" muted loop playsinline preload="none"><source src="../media/plaza-palos.mp4" type="video/mp4"></video><figcaption>Plaza Los Palos</figcaption></figure>
       </div>
     </div>
     <div class="marco" style="aspect-ratio:1239/1461"><img src="img/mapa.jpg" alt="Mapa de ubicación de Costa Dorada entre Tacna y la playa Los Palos" loading="lazy" width="1239" height="1461"></div>
@@ -426,6 +434,8 @@ if('IntersectionObserver' in window){
   vids.forEach(v=>io.observe(v));
 }
 vids.forEach(v=>{v.addEventListener('click',()=>{v.paused?v.play():v.pause()})});
+
+const wf=document.querySelector('.wa-float');const wfOn=()=>wf&&wf.classList.toggle('oculto',window.innerWidth<761&&window.scrollY<window.innerHeight*.7);window.addEventListener('scroll',wfOn,{passive:true});window.addEventListener('resize',wfOn);wfOn();
 }
 </script>
 </body>
