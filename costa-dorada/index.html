@@ -1,24 +1,431 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-PE">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Costa Dorada Ciudad Smart · Briad Group Inmobiliaria</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Costa Dorada Ciudad Smart · Lotes de playa en Tacna | Briad Group</title>
+<meta name="description" content="Costa Dorada Ciudad Smart: condominio resort en La Yarada Los Palos, Tacna. Lotes desde 160 m², club de playa, habilitación urbana aprobada y financiamiento directo a 36 meses sin intereses.">
+<link rel="canonical" href="https://grupobriad.com/proyectos/costa-dorada/">
+<meta name="theme-color" content="#0F2547">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_PE">
+<meta property="og:site_name" content="Briad Group Inmobiliaria">
+<meta property="og:title" content="Costa Dorada Ciudad Smart · Tu segunda casa, a minutos del mar">
+<meta property="og:description" content="Lotes desde 160 m² · Club de playa · Papeles en regla · 36 meses sin intereses">
+<meta property="og:url" content="https://grupobriad.com/proyectos/costa-dorada/">
+<meta property="og:image" content="https://grupobriad.com/proyectos/costa-dorada/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="description" content="Lotes de playa en La Yarada Los Palos, Tacna. Presentación del proyecto Costa Dorada Ciudad Smart.">
-<meta property="og:title" content="Costa Dorada Ciudad Smart · Briad Group Inmobiliaria">
-<meta property="og:description" content="Lotes desde 160 m² · Club de playa · Papeles en regla">
+<link rel="preload" as="image" href="media/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Residence","name":"Costa Dorada Ciudad Smart","description":"Condominio resort de playa con lotes desde 160 m² en La Yarada Los Palos, Tacna.","address":{"@type":"PostalAddress","addressLocality":"La Yarada Los Palos","addressRegion":"Tacna","addressCountry":"PE"},"url":"https://grupobriad.com/proyectos/costa-dorada/"}
+</script>
 <style>
-html,body{margin:0;height:100%;background:#0b1730;overflow:hidden}
-iframe{position:fixed;inset:0;width:100%;height:100%;border:0;display:block}
+/* VOICE: resort de playa, aspiracional pero concreto (cifras, precios, papeles)
+   IDEA: el folleto de un club de playa: video del mar arriba, luego datos, club, avance real y precios
+   PICTURE: video de portada a pantalla completa y el sobrevuelo real del terreno
+   COLOUR and TYPE: azul marino Costa Dorada dominante, arena de apoyo, dorado de acento; Poppins + Montserrat
+   LAYOUT: portada de video, franja de cifras, bloques alternos con foto/video, precios en tarjetas, cierre con WhatsApp */
+:root{color-scheme:light;--navy:#0F2547;--azul:#1B4886;--sky:#1597D3;--oro:#F2B51B;--oro-ink:#8A5E00;--arena:#F6F2E9;--papel:#FBF9F4;--ink:#14233D;--ink2:#4A5568;--linea:#E3DCCB;--wa:#1FAF55}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:16px/1.6 Poppins,system-ui,sans-serif;color:var(--ink);background:var(--papel);overflow-x:clip}
+a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%}
+.max{max-width:1180px;margin:0 auto;padding:0 24px}
+.eye{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--oro-ink)}
+h2{font-family:Montserrat,Poppins,sans-serif;font-size:clamp(28px,3.6vw,42px);font-weight:800;line-height:1.1;color:var(--navy);margin:8px 0 14px;text-wrap:balance}
+.sub{color:var(--ink2);max-width:640px}
+section.b{padding:clamp(56px,8vw,96px) 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:13px 26px;border-radius:40px;font-weight:600;font-size:15px;border:2px solid transparent;cursor:pointer;transition:.2s}
+.btn-wa{background:var(--wa);color:#fff}.btn-wa:hover{background:#178F45}
+.btn-oro{background:var(--oro);color:var(--navy)}.btn-oro:hover{filter:brightness(1.06)}
+.btn-l{border-color:rgba(255,255,255,.7);color:#fff}.btn-l:hover{background:rgba(255,255,255,.12)}
+.wa-i{width:20px;height:20px;fill:currentColor;flex:none}
+
+.vid{position:relative;margin-left:auto;margin-right:auto;border-radius:16px;overflow:hidden;background:#0b1a33;aspect-ratio:16/9}
+.vid video{width:100%;height:100%;object-fit:cover}
+.vid .cap{position:absolute;left:14px;top:14px;background:rgba(15,37,71,.82);color:#fff;font-size:13px;font-weight:600;padding:5px 12px;border-radius:20px}
+.vid .cap i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff4d4d;margin-right:6px;animation:rec 1.4s infinite}
+@keyframes rec{50%{opacity:.25}}
+a:focus-visible,button:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
+.ref{font-size:12px;color:var(--ink2);margin-top:12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<iframe id="p" src="../presentacion.html" allow="autoplay; fullscreen" allowfullscreen title="Costa Dorada Ciudad Smart"></iframe>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="wa" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.4a.5.5 0 000-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a.9.9 0 00-.7.3 2.8 2.8 0 00-.9 2.1 4.9 4.9 0 001 2.6 11.2 11.2 0 004.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 001.7-1.2 2.1 2.1 0 00.1-1.2c0-.1-.2-.2-.4-.3z"/></defs></svg>
+
+<style>
+.top{position:fixed;inset:0 0 auto;z-index:40;transition:background .3s,box-shadow .3s}
+.top .max{display:flex;align-items:center;gap:16px;height:66px}
+.top .br{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;font-size:14px;letter-spacing:.04em}
+.top .br svg{width:30px;height:30px}
+.top nav{margin-left:auto;display:flex;gap:22px;font-size:14px;font-weight:500;color:#fff}
+.top nav a:hover{color:var(--oro)}
+.top .btn{min-height:40px;padding:8px 18px;font-size:14px}
+.top.solid{background:rgba(15,37,71,.96);box-shadow:0 6px 20px rgba(0,0,0,.18)}
+@media(max-width:860px){.top nav{display:none}.top .br span{display:none}}
+</style>
+<header class="top" id="top">
+  <div class="max">
+    <a class="br" href="https://grupobriad.com/" aria-label="Briad Group Inmobiliaria, inicio"><svg viewBox="-10 -10 471 469" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M126,1 119,10 119,176 115,179 9,218 2,224 0,229 0,438 3,443 9,448 164,448 173,438 173,347 148,321 150,319 187,307 193,299 194,172 190,163 181,157 171,157 161,162 154,163 155,40 277,87 277,434 279,436 279,440 288,448 424,447 450,420 450,246 448,242 438,236 328,190 313,182 313,73 311,66 306,61 146,0ZM314,221 417,265 417,405 407,415 313,414ZM157,199 158,280 156,282 108,297 100,304 97,310 97,316 100,322 139,360 139,414 36,415 34,246Z"/></svg><span>BRIAD GROUP</span></a>
+    <nav aria-label="Secciones"><a href="#proyecto">Proyecto</a><a href="#club">Club de playa</a><a href="#avance">Avance</a><a href="#precios">Precios</a><a href="https://grupobriad.com/#proyectos">Otros proyectos</a></nav>
+    <a class="btn btn-wa wa-link" data-msg="quiero información del proyecto Costa Dorada Ciudad Smart." target="_blank" rel="noopener"><svg class="wa-i" viewBox="0 0 24 24"><use href="#wa"/></svg>Escríbenos</a>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;min-height:min(100svh,880px);display:flex;align-items:flex-end;color:#fff;background:var(--navy) url(media/hero.jpg) center/cover;overflow:hidden}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,37,71,.55) 0%,rgba(15,37,71,.05) 35%,rgba(15,37,71,.35) 60%,rgba(15,37,71,.92) 100%)}
+.hero .max{position:relative;z-index:1;width:100%;padding-top:120px;padding-bottom:clamp(40px,7vw,80px)}
+.hero .logo{width:min(340px,70vw);margin-bottom:18px;filter:drop-shadow(0 4px 18px rgba(0,0,0,.35))}
+.hero .lugar{font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--oro)}
+.hero h1{font-family:Montserrat,Poppins,sans-serif;font-size:clamp(34px,5.2vw,60px);font-weight:800;line-height:1.05;margin:10px 0 16px;max-width:760px;text-wrap:balance}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.chips span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(6px);padding:6px 14px;border-radius:30px;font-size:14px;font-weight:500}
+.hero .btns{display:flex;gap:12px;flex-wrap:wrap}
+</style>
+<section class="hero" id="inicio">
+  <video id="hv" muted loop playsinline preload="metadata" poster="media/hero.jpg" aria-hidden="true"><source src="media/hero.mp4" type="video/mp4"></video>
+  <div class="max">
+    <img class="logo" src="img/logo-costa-dorada.png" alt="Costa Dorada Ciudad Smart" width="700" height="311">
+    <div class="lugar">Condominio resort · La Yarada Los Palos, Tacna</div>
+    <h1>Tu segunda casa, a minutos del mar.</h1>
+    <div class="chips"><span>Lotes desde 160 m²</span><span>Club de playa</span><span>Papeles en regla</span><span>36 meses sin intereses</span></div>
+    <div class="btns">
+      <a class="btn btn-oro" href="#precios">Ver lotes y precios</a>
+      <a class="btn btn-l" href="#sobrevuelo">Ver el sobrevuelo real</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.vuelo{background:var(--navy);color:#fff;padding:clamp(48px,7vw,84px) 0 clamp(40px,6vw,64px)}
+.vuelo .eye{color:var(--oro)}.vuelo h2{color:#fff}.vuelo .sub{color:rgba(255,255,255,.8)}
+.vuelo .vid{margin-top:26px;max-width:1040px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+</style>
+<section class="vuelo" id="sobrevuelo">
+  <div class="max">
+    <div class="eye">Sobrevuelo de la zona</div>
+    <h2>Recorre Costa Dorada desde el aire.</h2>
+    <p class="sub">Imágenes reales grabadas con dron en noviembre de 2026: el terreno, los lotes ya trazados y su entorno en La Yarada Los Palos.</p>
+    <div class="vid"><video class="auto" muted loop playsinline preload="metadata" poster="../media/sobrevuelo.jpg"><source src="../media/sobrevuelo.mp4" type="video/mp4"></video><span class="cap"><i></i>Sobrevuelo real · noviembre 2026</span></div>
+  </div>
+</section>
+
+<style>
+.cifras{background:var(--navy);color:#fff}
+.cifras .max{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding-top:34px;padding-bottom:34px}
+.cifras div{padding:6px 18px;border-left:1px solid rgba(255,255,255,.15)}
+.cifras div:first-child{border:0}
+.cifras b{display:block;font-family:Montserrat,sans-serif;font-size:clamp(28px,3.4vw,40px);font-weight:800;color:var(--oro);line-height:1.1}
+.cifras span{font-size:14px;opacity:.85}
+@media(max-width:760px){.cifras .max{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 0}.cifras div:nth-child(3){border:0}}
+</style>
+<section class="cifras" aria-label="El proyecto en cifras">
+  <div class="max">
+    <div><b>1,522</b><span>lotes en el proyecto</span></div>
+    <div><b>160–288 m²</b><span>por lote</span></div>
+    <div><b>04</b><span>etapas</span></div>
+    <div><b>327</b><span>familias ya confiaron</span></div>
+  </div>
+</section>
+
+<style>
+.dos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.dos.inv>:first-child{order:2}
+.lista{list-style:none;display:grid;gap:12px;margin-top:22px}
+.lista li{display:flex;gap:12px;align-items:flex-start}
+.lista b{flex:none;min-width:86px;font-family:Montserrat,sans-serif;font-weight:800;color:var(--azul);font-size:18px;line-height:1.3}
+.lista span{color:var(--ink2)}
+.marco{border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(15,37,71,.18);background:#dfe6ef}
+.marco img,.marco video{width:100%;height:100%;object-fit:cover}
+.mini{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.mini figure{border-radius:12px;overflow:hidden;background:#dfe6ef;position:relative;aspect-ratio:16/10}
+.mini img,.mini video{width:100%;height:100%;object-fit:cover}
+.mini figcaption{position:absolute;left:8px;bottom:8px;background:rgba(15,37,71,.78);color:#fff;font-size:12px;padding:3px 10px;border-radius:20px}
+.mapa{margin-top:clamp(36px,5vw,56px)}
+.mapa-cab{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+.mapa-cab h3{font-family:Montserrat,Poppins,sans-serif;font-size:clamp(22px,2.4vw,28px);font-weight:800;color:var(--navy);margin-top:4px}
+.mapa-f{border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(15,37,71,.15);aspect-ratio:16/7;background:#dfe6ef}
+.mapa-f iframe{width:100%;height:100%;border:0;display:block}
+@media(max-width:760px){.mapa-f{aspect-ratio:4/5}.mapa-cab .btn{width:100%}}
+@media(max-width:860px){.dos{grid-template-columns:minmax(0,1fr)}.dos.inv>:first-child{order:0}}
+</style>
+<section class="b" id="proyecto">
+  <div class="max dos">
+    <div>
+      <div class="eye">Ubicación estratégica</div>
+      <h2>A minutos de la playa y bien conectado con Tacna.</h2>
+      <p class="sub">La Yarada Los Palos es la zona que más crece en Tacna: nuevas pistas y carreteras, apuesta por la energía solar y playas limpias y cuidadas.</p>
+      <ul class="lista">
+        <li><b>3 min</b><span>de la playa Los Palos</span></li>
+        <li><b>20–25 min</b><span>del centro de Tacna</span></li>
+        <li><b>Directo</b><span>acceso desde la Panamericana Sur</span></li>
+        <li><b>Frontera</b><span>a pocos minutos de Chile, ideal para conexión y comercio</span></li>
+      </ul>
+      <div class="mini">
+        <figure><video class="auto" muted loop playsinline preload="none" poster="img/pistas.jpg"><source src="../media/playa-mar.mp4" type="video/mp4"></video><figcaption>Playa Los Palos</figcaption></figure>
+        <figure><video class="auto" muted loop playsinline preload="none"><source src="../media/plaza-palos.mp4" type="video/mp4"></video><figcaption>Plaza de La Yarada Los Palos</figcaption></figure>
+      </div>
+    </div>
+    <div class="marco" style="aspect-ratio:1239/1461"><img src="img/mapa.jpg" alt="Mapa de ubicación de Costa Dorada entre Tacna y la playa Los Palos" loading="lazy" width="1239" height="1461"></div>
+  </div>
+  <div class="max mapa">
+    <div class="mapa-cab"><div><div class="eye">Ubicación exacta</div><h3>Costa Dorada en Google Maps</h3></div>
+      <a class="btn btn-oro" href="https://maps.app.goo.gl/Qk2YizsyHfUGW9oc8" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <div class="mapa-f"><iframe src="https://maps.google.com/maps?q=-18.267068,-70.422093&amp;z=14&amp;output=embed" title="Ubicación de Costa Dorada en Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+  </div>
+</section>
+
+<style>
+.plan{background:var(--arena)}
+.plan .marco{margin-top:26px;aspect-ratio:1600/888}
+</style>
+<section class="b plan">
+  <div class="max">
+    <div class="eye">Vista integral del proyecto</div>
+    <h2>Un diseño pensado para vivir mejor.</h2>
+    <p class="sub">Lotes ordenados por manzanas alrededor de un club central, con parques, áreas recreativas y ciclovía perimetral.</p>
+    <div class="marco"><img src="img/masterplan.jpg" alt="Plano referencial del proyecto con lotes, club central y áreas recreativas" loading="lazy" width="1600" height="888"></div>
+    <p class="ref">Plano referencial.</p>
+  </div>
+</section>
+
+<style>
+.club{background:var(--navy);color:#fff}
+.club h2{color:#fff}.club .sub{color:rgba(255,255,255,.8)}.club .eye{color:var(--oro)}
+.club .marco{aspect-ratio:16/9;background:#0b1a33}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.tags span{border:1px solid rgba(255,255,255,.28);border-radius:30px;padding:6px 14px;font-size:14px}
+.galeria{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:40px}
+.galeria figure{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:16/10;background:#0b1a33}
+.galeria img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.galeria figure:hover img{transform:scale(1.05)}
+.galeria figcaption{position:absolute;left:0;right:0;bottom:0;padding:24px 14px 10px;background:linear-gradient(transparent,rgba(11,26,51,.85));font-weight:600;font-size:15px}
+.club .ref{color:rgba(255,255,255,.6)}
+@media(max-width:760px){.galeria{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="b club" id="club">
+  <div class="max">
+    <div class="dos">
+      <div>
+        <div class="eye">El corazón del proyecto</div>
+        <h2>Un club de playa para volver cada fin de semana.</h2>
+        <p class="sub">Piscinas, deporte y gastronomía a pasos de tu lote, para disfrutar en familia todo el año.</p>
+        <div class="tags"><span>Parque acuático</span><span>Pool bar y bar flotante</span><span>Restaurante de ~1,500 m²</span><span>Zona de bungalows</span><span>3 canchas de pádel</span><span>2 canchas de frontón</span><span>Vóley playa</span><span>Estacionamiento para ~200 autos</span></div>
+      </div>
+      <div class="marco"><video class="auto" muted loop playsinline preload="none" poster="../media/club.jpg"><source src="../media/club.mp4" type="video/mp4"></video></div>
+    </div>
+    <div class="galeria">
+      <figure><img src="img/parque-acuatico.jpg" alt="Parque acuático con juegos inflables" loading="lazy"><figcaption>Parque acuático</figcaption></figure>
+      <figure><img src="img/pool-bar.jpg" alt="Pool bar dentro de la piscina" loading="lazy"><figcaption>Pool bar</figcaption></figure>
+      <figure><img src="img/restaurante.jpg" alt="Restaurante con terrazas al aire libre" loading="lazy"><figcaption>Restaurante con terrazas</figcaption></figure>
+      <figure><img src="img/padel.jpg" alt="Canchas de pádel" loading="lazy"><figcaption>Canchas de pádel</figcaption></figure>
+      <figure><img src="img/voley.jpg" alt="Cancha de vóley playa" loading="lazy"><figcaption>Vóley playa</figcaption></figure>
+      <figure><img src="img/ciclovia.jpg" alt="Ciclovía perimetral" loading="lazy"><figcaption>Ciclovía perimetral</figcaption></figure>
+    </div>
+    <p class="ref">Imágenes referenciales.</p>
+  </div>
+</section>
+
+<style>
+.parques .galeria figcaption{color:#fff}
+.parques .galeria{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:30px}
+.parques .galeria figure{aspect-ratio:4/5;background:#dfe6ef}
+.parques .galeria small{display:block;font-weight:400;font-size:13px;opacity:.85}
+@media(max-width:860px){.parques .galeria{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="b parques">
+  <div class="max">
+    <div class="eye">Parques y áreas verdes</div>
+    <h2>Espacios para que toda la familia disfrute.</h2>
+    <p class="sub">Además: tirolesa, circuito de motocross, mirador panorámico, pet park, zona de parrillas y calistenia.</p>
+    <div class="galeria">
+      <figure><img src="img/parque-familiar.jpg" alt="Vista aérea del parque familiar" loading="lazy"><figcaption>Parque familiar<small>Glorieta, biohuerto y mobiliario urbano</small></figcaption></figure>
+      <figure><img src="img/juegos.jpg" alt="Zona de juegos para niños" loading="lazy"><figcaption>Juegos para niños<small>Áreas seguras al aire libre</small></figcaption></figure>
+      <figure><img src="img/fogatas.jpg" alt="Zona de fogatas" loading="lazy"><figcaption>Zona de fogatas<small>Noches en familia y con amigos</small></figcaption></figure>
+      <figure><img src="img/futbol.jpg" alt="Cancha de fútbol de grass" loading="lazy"><figcaption>Fútbol en grass<small>Cancha con butacas</small></figcaption></figure>
+    </div>
+    <p class="ref">Imágenes referenciales.</p>
+  </div>
+</section>
+
+<style>
+.avance{background:var(--arena)}
+.vids{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px;margin-top:30px}
+
+.son{position:absolute;right:12px;bottom:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(15,37,71,.8);color:#fff;font-size:18px;cursor:pointer}
+@media(max-width:860px){.vids{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="b avance" id="avance">
+  <div class="max">
+    <div class="eye">Costa Dorada hoy</div>
+    <h2>Así está Costa Dorada hoy.</h2>
+    <p class="sub">Imágenes reales del terreno, grabadas en noviembre de 2026: los lotes ya están trazados y señalizados por manzana.</p>
+    <div class="vids">
+            <div class="vid"><video class="auto" muted loop playsinline preload="none" poster="../media/entrada.jpg"><source src="../media/entrada.mp4" type="video/mp4"></video><span class="cap"><i></i>La entrada del proyecto hoy</span></div>
+<div class="vid"><video class="auto" muted loop playsinline preload="none" poster="../media/club.jpg"><source src="../media/portada.mp4" type="video/mp4"></video><span class="cap">Así se verá el club · referencial</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.papeles .items{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px}
+.papeles .it{background:#fff;border:1px solid var(--linea);border-radius:16px;padding:24px;border-top:4px solid var(--oro)}
+.papeles .it b{font-family:Montserrat,sans-serif;font-size:28px;font-weight:800;color:var(--oro-ink)}
+.papeles .it h3{font-size:17px;color:var(--navy);margin:6px 0}
+.papeles .it p{font-size:14px;color:var(--ink2)}
+.resp{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,48px);align-items:center;margin-top:56px;background:var(--navy);color:#fff;border-radius:20px;overflow:hidden}
+.resp img{width:100%;height:100%;object-fit:cover;max-height:420px}
+.resp .t{padding:clamp(24px,4vw,44px) clamp(24px,4vw,44px) clamp(24px,4vw,44px) 0}
+.resp h3{font-family:Montserrat,sans-serif;font-size:26px;font-weight:800;margin:6px 0 10px}
+.resp p{opacity:.85}
+.resp .k{display:flex;gap:26px;flex-wrap:wrap;margin-top:18px}
+.resp .k b{display:block;color:var(--oro);font-family:Montserrat,sans-serif;font-size:26px;font-weight:800;line-height:1}
+.resp .k span{font-size:13px;opacity:.8}
+@media(max-width:960px){.papeles .items{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.resp{grid-template-columns:minmax(0,1fr)}.resp .t{padding:0 24px 28px}.resp img{max-height:280px}}
+@media(max-width:520px){.papeles .items{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="b papeles">
+  <div class="max">
+    <div class="eye">Seguridad jurídica</div>
+    <h2>Papeles en regla, no promesas.</h2>
+    <div class="items">
+      <div class="it"><b>01</b><h3>Habilitación urbana aprobada</h3><p>El terreno está listo para construir y abre la puerta al financiamiento bancario.</p></div>
+      <div class="it"><b>02</b><h3>Agua, luz y desagüe</h3><p>Servicios básicos con conexión formal.</p></div>
+      <div class="it"><b>03</b><h3>Título independiente</h3><p>Cada lote con su propio título de propiedad, ya en trámite.</p></div>
+      <div class="it"><b>04</b><h3>Certificación ISO 9001</h3><p>Sistema de gestión de la calidad certificado.</p></div>
+    </div>
+    <div class="resp">
+      <img src="img/equipo.jpg" alt="Equipo de Casa Dorada Constructora Inmobiliaria en Tacna" loading="lazy">
+      <div class="t">
+        <div class="eye" style="color:var(--oro)">Quién está detrás</div>
+        <h3>Casa Dorada Constructora Inmobiliaria</h3>
+        <p>Más de 10 años en el sector inmobiliario de Tacna, desarrollando habilitaciones urbanas con calidad constructiva, cumplimiento de plazos y títulos de propiedad.</p>
+        <div class="k"><div><b>+10</b><span>años en Tacna</span></div><div><b>+4</b><span>proyectos entregados</span></div><div><b>ISO 9001</b><span>gestión de la calidad</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.precios{background:var(--arena)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.card{background:#fff;border:1px solid var(--linea);border-radius:18px;padding:28px;display:flex;flex-direction:column}
+.card.dest{border:2px solid var(--oro);box-shadow:0 18px 40px rgba(138,94,0,.12)}
+.card .et{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--oro-ink)}
+.card .m2{font-family:Montserrat,sans-serif;font-size:34px;font-weight:800;color:var(--navy);margin:6px 0 2px}
+.card .pr{font-size:24px;font-weight:700;color:var(--azul);white-space:nowrap}
+.card .usd{font-size:14px;color:var(--ink2)}
+.card ul{list-style:none;margin:16px 0 22px;display:grid;gap:8px;font-size:15px}
+.card li:before{content:"✓";color:var(--wa);font-weight:700;margin-right:8px}
+.card .btn{margin-top:auto;width:100%}
+.promo{margin-top:26px;background:linear-gradient(120deg,#8A1C1C,#C0392B);color:#fff;border-radius:18px;padding:clamp(22px,3vw,32px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:center}
+.promo h3{font-family:Montserrat,sans-serif;font-size:24px;font-weight:800;line-height:1.2}
+.promo .o{background:rgba(255,255,255,.12);border-radius:14px;padding:16px}
+.promo .o b{display:block;font-family:Montserrat,sans-serif;font-size:30px;font-weight:800;color:#FFD77A;line-height:1.1}
+.promo small{display:block;opacity:.85;font-size:12.5px;margin-top:6px}
+.nota{font-size:13px;color:var(--ink2);margin-top:14px}
+@media(max-width:960px){.cards{grid-template-columns:minmax(0,1fr)}.promo{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="b precios" id="precios">
+  <div class="max">
+    <div class="eye">Lotes y precios</div>
+    <h2>El precio exacto, sin letra chica escondida.</h2>
+    <p class="sub">Financiamiento directo con el desarrollador: paga el saldo en 36 meses sin intereses y sin bancos.</p>
+    <div class="cards">
+      <div class="card"><div class="et">Etapa 1–2</div><div class="m2">160 m²</div><div class="pr">S/ 60,400</div><div class="usd">≈ US$ 17,507</div><ul><li>Inicial desde S/ 16,000</li><li>Saldo en 36 meses sin intereses</li></ul><a class="btn btn-wa wa-link" data-msg="quiero información de los lotes de 160 m² (Etapa 1–2) de Costa Dorada." target="_blank" rel="noopener"><svg class="wa-i" viewBox="0 0 24 24"><use href="#wa"/></svg>Separar este lote</a></div>
+      <div class="card dest"><div class="et">Etapa 2</div><div class="m2">200 m²</div><div class="pr">S/ 106,000</div><div class="usd">≈ US$ 30,725</div><ul><li>Inicial S/ 30,300</li><li>Saldo en 36 meses sin intereses</li></ul><a class="btn btn-wa wa-link" data-msg="quiero información de los lotes de 200 m² (Etapa 2) de Costa Dorada." target="_blank" rel="noopener"><svg class="wa-i" viewBox="0 0 24 24"><use href="#wa"/></svg>Separar este lote</a></div>
+      <div class="card"><div class="et">Etapa 3 · Club House</div><div class="m2">288 m²</div><div class="pr">S/ 217,734</div><div class="usd">≈ US$ 63,111</div><ul><li>Inicial S/ 106,367</li><li>Saldo en 36 meses sin intereses</li></ul><a class="btn btn-wa wa-link" data-msg="quiero información de los lotes de 288 m² (Etapa 3 · Club House) de Costa Dorada." target="_blank" rel="noopener"><svg class="wa-i" viewBox="0 0 24 24"><use href="#wa"/></svg>Separar este lote</a></div>
+    </div>
+    <div class="promo" id="navidad">
+      <div><div class="eye" style="color:#FFD77A">Campaña de Navidad · solo Etapa 1</div><h3>Por Navidad, tu lote con un descuento que no se repite.</h3></div>
+      <div class="o"><b>50% dscto.</b>Al contado, en cualquier lote de la Etapa 1</div>
+      <div class="o"><b>S/ 15,000</b>Inicial desde, financiado y también con descuento<small>Plazo y porcentaje según evaluación directa con la inmobiliaria, sin bancos.</small></div>
+    </div>
+    <p class="nota">Montos en dólares referenciales al tipo de cambio de 3.45. Precios sujetos a disponibilidad. Promoción válida solo para lotes de la Etapa 1, sujeta a disponibilidad y a evaluación interna en el caso de financiamiento.</p>
+  </div>
+</section>
+
+<style>
+.porque .items{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px}
+.porque .it{padding:4px 0}
+.porque .it b{font-family:Montserrat,sans-serif;font-size:15px;font-weight:800;color:var(--oro-ink)}
+.porque .it h3{font-size:18px;color:var(--navy);margin:4px 0 6px}
+.porque .it p{font-size:14.5px;color:var(--ink2)}
+@media(max-width:960px){.porque .items{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.porque .items{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="b porque">
+  <div class="max">
+    <div class="eye">Tu inversión</div>
+    <h2>¿Por qué invertir ahora?</h2>
+    <div class="items">
+      <div class="it"><b>01</b><h3>Precio de preventa</h3><p>Las obras ya empezaron. Separa hoy y asegura tu precio antes de que el proyecto esté terminado.</p></div>
+      <div class="it"><b>02</b><h3>0% de interés</h3><p>Financiamiento directo con el desarrollador: paga el saldo en 36 meses, sin bancos.</p></div>
+      <div class="it"><b>03</b><h3>Ingresos por alquiler</h3><p>Construye tu casa de playa y alquílala por temporadas o en Airbnb.</p></div>
+      <div class="it"><b>04</b><h3>Demanda todo el año</h3><p>Resort de playa cerca de la frontera, atractivo para viajeros peruanos y chilenos.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.cierre{position:relative;color:#fff;text-align:center;background:var(--navy) url(img/piscina-aerea.jpg) center/cover;padding:clamp(80px,12vw,150px) 0}
+.cierre:before{content:"";position:absolute;inset:0;background:rgba(15,37,71,.72)}
+.cierre .max{position:relative}
+.cierre h2{color:#fff;margin:10px auto 12px;max-width:720px}
+.cierre p{max-width:560px;margin:0 auto 26px;opacity:.9}
+.cierre .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.cierre .num{margin-top:18px;font-size:14px;opacity:.85}
+footer{background:#0b1a33;color:rgba(255,255,255,.7);font-size:14px;padding:30px 0}
+footer .max{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer img{height:34px;width:auto}
+footer a:hover{color:#fff}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--wa);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,.28)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+</style>
+<section class="cierre">
+  <div class="max">
+    <div class="eye" style="color:var(--oro)">Siguiente paso</div>
+    <h2>Separa tu lote hoy, a precio de hoy.</h2>
+    <p>Agenda un tour gratuito por el proyecto o una videollamada con tu asesor y resuelve todas tus dudas.</p>
+    <div class="btns">
+      <a class="btn btn-wa wa-link" data-msg="quiero agendar un tour gratuito por Costa Dorada Ciudad Smart." target="_blank" rel="noopener"><svg class="wa-i" viewBox="0 0 24 24"><use href="#wa"/></svg>Agendar tour gratuito</a>
+      <a class="btn btn-l" href="../presentacion.html" target="_blank" rel="noopener">Ver presentación completa</a>
+    </div>
+    <div class="num">WhatsApp +51 947 976 580 · Lun–Vie 9:00 a.m.–6:00 p.m. · Sáb y Dom 10:00 a.m.–12:00 m.</div>
+  </div>
+</section>
+<footer>
+  <div class="max">
+    <div><img src="img/logo-briad.png" alt="Briad Group Inmobiliaria" width="600" height="155"></div>
+    <div>Costa Dorada Ciudad Smart · La Yarada Los Palos, Tacna · <a href="https://grupobriad.com/#proyectos">Ver otros proyectos</a></div>
+  </div>
+</footer>
+<a class="wa-float wa-link" data-msg="quiero información del proyecto Costa Dorada Ciudad Smart." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24"><use href="#wa"/></svg></a>
+
 <script>
-var f=document.getElementById('p');
-f.addEventListener('load',function(){try{f.contentWindow.focus();}catch(e){}});
-document.addEventListener('keydown',function(e){try{f.contentWindow.focus();f.contentWindow.document.dispatchEvent(new KeyboardEvent('keydown',{key:e.key,bubbles:true}));}catch(err){}});
+{
+const WA='51947976580';
+document.querySelectorAll('.wa-link').forEach(a=>{a.href='https://wa.me/'+WA+'?text='+encodeURIComponent('Hola, vengo de la web de Briad Group y '+a.dataset.msg)});
+const top=document.getElementById('top');
+const onScroll=()=>top.classList.toggle('solid',window.scrollY>40);
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+const quieto=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const hv=document.getElementById('hv');
+if(!quieto){hv.preload='auto';hv.play().catch(()=>{})}
+const vids=[...document.querySelectorAll('video.auto')];
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting&&!quieto){v.preload='auto';v.play().catch(()=>{})}else{v.pause()}}),{threshold:.35});
+  vids.forEach(v=>io.observe(v));
+}
+vids.forEach(v=>{v.addEventListener('click',()=>{v.paused?v.play():v.pause()})});
+}
 </script>
 </body>
 </html>
