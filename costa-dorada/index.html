@@ -79,9 +79,10 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--oro);outline-offset
 <style>
 .hero{position:relative;min-height:min(100svh,880px);display:flex;align-items:flex-end;color:#fff;background:var(--navy) url(media/hero.jpg) center/cover;overflow:hidden}
 .hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,37,71,.55) 0%,rgba(15,37,71,.05) 35%,rgba(15,37,71,.35) 60%,rgba(15,37,71,.92) 100%)}
+.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 45% 40% at 88% 14%,rgba(15,37,71,.55),rgba(15,37,71,0) 70%),linear-gradient(180deg,rgba(15,37,71,.55) 0%,rgba(15,37,71,.05) 35%,rgba(15,37,71,.35) 60%,rgba(15,37,71,.92) 100%)}
 .hero .max{position:relative;z-index:1;width:100%;padding-top:120px;padding-bottom:clamp(40px,7vw,80px)}
-.hero .logo{width:min(340px,70vw);margin-bottom:18px;filter:drop-shadow(0 4px 18px rgba(0,0,0,.35))}
+.hero .logo{position:absolute;z-index:2;top:clamp(86px,11vh,118px);right:max(24px,calc((100vw - 1180px)/2 + 24px));width:clamp(170px,19vw,270px);height:auto;filter:drop-shadow(0 4px 18px rgba(0,0,0,.4))}
+@media(max-width:600px){.hero .logo{top:80px;width:150px}}
 .hero .lugar{font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--oro)}
 .hero h1{font-family:Montserrat,Poppins,sans-serif;font-size:clamp(34px,5.2vw,60px);font-weight:800;line-height:1.05;margin:10px 0 16px;max-width:760px;text-wrap:balance}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
@@ -89,9 +90,9 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--oro);outline-offset
 .hero .btns{display:flex;gap:12px;flex-wrap:wrap}
 </style>
 <section class="hero" id="inicio">
+  <img class="logo" src="img/logo-costa-dorada.png" alt="Costa Dorada Ciudad Smart" width="700" height="311">
   <video id="hv" muted loop playsinline preload="metadata" poster="media/hero.jpg" aria-hidden="true"><source src="media/hero.mp4" type="video/mp4"></video>
   <div class="max">
-    <img class="logo" src="img/logo-costa-dorada.png" alt="Costa Dorada Ciudad Smart" width="700" height="311">
     <div class="lugar">Condominio resort · La Yarada Los Palos, Tacna</div>
     <h1>Tu segunda casa, a minutos del mar.</h1>
     <div class="chips"><span>Lotes desde 160 m²</span><span>Club de playa</span><span>Papeles en regla</span><span>36 meses sin intereses</span></div>
